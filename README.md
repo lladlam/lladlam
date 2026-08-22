@@ -91,7 +91,7 @@
 | 平台 | 技术 |
 |:---:|:---|
 | **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square) |
-| **嵌入式** | ![NuttX](https://img.shields.io/badge/NuttX-orange?style=flat-square) ![LVGL](https://img.shields.io/badge/LVGL-38B9FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBkPSJNMjAsODAgTDUwLDIwIEw4MCw4MCBMMjAsODAgWiIgZmlsbD0iIzM4QjlGRiIvPjwvc3ZnPg==) ![RISC-V](https://img.shields.io/badge/RISC--V-A21529?style=flat-square&logo=riscv&logoColor=white) |
+| **嵌入式** | ![NuttX](https://img.shields.io/badge/NuttX-orange?style=flat-square) ![LVGL](https://img.shields.io/badge/LVGL-38B9FF?style=flat-square) ![RISC-V](https://img.shields.io/badge/RISC--V-A21529?style=flat-square&logo=riscv&logoColor=white) |
 | **Desktop** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) |
 | **Web/Tools** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) |
 
@@ -106,6 +106,18 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lladlam&show_icons=true&theme=radical&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lladlam&layout=compact&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+## 💖 赞助
+
+<div align="center">
+
+### 我很可爱，请给我钱
+
+[![Sponsor](https://img.shields.io/badge/通过爱发电赞助我-FF6154?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ifdian.net/a/lladlam)
 
 </div>
 
