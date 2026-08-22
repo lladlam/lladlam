@@ -103,9 +103,11 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lladlam&show_icons=true&theme=radical&hide_border=true)
+![Repos](https://img.shields.io/badge/Repos-37-586069?style=flat-square&logo=github)
+![Followers](https://img.shields.io/badge/Followers-10-586069?style=flat-square&logo=github)
+![Stars](https://img.shields.io/badge/Stars-300+-f9d71c?style=flat-square&logo=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lladlam&layout=compact&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=lladlam&theme=radical&hide_border=true)
 
 </div>
 
