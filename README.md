@@ -5,7 +5,7 @@
 **全栈开发者 | 开源爱好者 | AI 硬件探索者**
 
 [![GitHub](https://img.shields.io/badge/GitHub-lladlam-181717?style=flat-square&logo=github)](https://github.com/lladlam)
-[![Blog](https://img.shields.io/badge/Blog-afdian.lladlam.top-FF6154?style=flat-square)](https://afdian.lladlam.top)
+[![Blog](https://img.shields.io/badge/Blog-www.lladlam.top-FF6154?style=flat-square)](https://www.lladlam.top)
 
 </div>
 
