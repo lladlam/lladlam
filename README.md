@@ -1,0 +1,133 @@
+<div align="center">
+
+# Hi, I'm lladlam 👋
+
+**全栈开发者 | 开源爱好者 | AI 硬件探索者**
+
+[![GitHub](https://img.shields.io/badge/GitHub-lladlam-181717?style=flat-square&logo=github)](https://github.com/lladlam)
+[![Blog](https://img.shields.io/badge/Blog-afdian.lladlam.top-FF6154?style=flat-square)](https://afdian.lladlam.top)
+
+</div>
+
+---
+
+## 🚀 关于我
+
+热衷于将创意变为现实的开发者，涉猎 Android 原生应用、嵌入式 IoT、Windows 系统开发和 AI 应用。相信开源的力量，喜欢折腾各种有趣的技术。
+
+---
+
+## 💡 项目展示
+
+<table>
+<tr>
+<td width="50%">
+
+### 🎵 MeloX-Android
+> 基于 MeloX 的原生 Android 网易云音乐客户端
+
+`Kotlin` `Jetpack Compose` `Media3/ExoPlayer`
+
+- Apple Music 风格 UI + Liquid Glass 效果
+- 逐字歌词、AutoMix、均衡器
+- 小米 HyperOS 焦点通知适配
+
+[![](https://img.shields.io/github/stars/lladlam/MeloX-Android?style=social)](https://github.com/lladlam/MeloX-Android)
+
+</td>
+<td width="50%">
+
+### 🏠 OpenVela D13x 家庭中控屏
+> openvela AI Contest 2026 参赛作品
+
+`NuttX` `LVGL` `RISC-V` `MIoT`
+
+- 完整启动链路 + 1024x600 触摸屏
+- 米家扫码登录 + 设备控制
+- 板端主动智能引擎
+
+[![](https://img.shields.io/github/stars/lladlam/contest2026_011_ladelamuStudio?style=social)](https://github.com/lladlam/contest2026_011_ladelamuStudio)
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 💎 LlaShell
+> 开源 Windows Shell 替换
+
+`C++20` `Win32 SDK` `IPC`
+
+- 多进程架构，无 COM/UWP
+- 文件管理器 + 任务栏 + 桌面
+- FFmpeg 缩略图生成
+
+[![](https://img.shields.io/github/stars/lladlam/LlaShell?style=social)](https://github.com/lladlam/LlaShell)
+
+</td>
+<td>
+
+### 🐾 BandPet
+> 小米手环宠物养成应用
+
+`Vela` `快应用` `AIoT`
+
+- 500+ 活跃用户
+- 宠物养成 + 商城兑换 + 排行榜
+- 交换饰品等社交玩法
+
+[![](https://img.shields.io/github/stars/lladlam/BandPet?style=social)](https://github.com/lladlam/BandPet)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ 技术栈
+
+<div align="center">
+
+| 平台 | 技术 |
+|:---:|:---|
+| **Mobile** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square) |
+| **嵌入式** | ![NuttX](https://img.shields.io/badge/NuttX-orange?style=flat-square) ![LVGL](https://img.shields.io/badge/LVGL-38B9FF?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBkPSJNMjAsODAgTDUwLDIwIEw4MCw4MCBMMjAsODAgWiIgZmlsbD0iIzM4QjlGRiIvPjwvc3ZnPg==) ![RISC-V](https://img.shields.io/badge/RISC--V-A21529?style=flat-square&logo=riscv&logoColor=white) |
+| **Desktop** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white) |
+| **Web/Tools** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white) |
+
+</div>
+
+---
+
+## 📊 GitHub 统计
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lladlam&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lladlam&layout=compact&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+## 🔍 其他项目
+
+| 项目 | 说明 |
+|:---|:---|
+| [ClassIsland-Theme-LFG](https://github.com/lladlam/ClassIsland-Theme-LFG) | 受 Apple Liquid Glass 启发的 ClassIsland 玻璃主题 |
+| [ClassIsland-MiMoTTS](https://github.com/lladlam/ClassIsland-MiMoTTS) | ClassIsland 小米 MiMo TTS 语音插件 |
+| [GetWebDeepseek](https://github.com/lladlam/GetWebDeepseek) | DeepSeek Web 端对话转 OpenAI 兼容 API |
+| [BandEnglish](https://github.com/lladlam/BandEnglish) | 小米手环英语学习应用（艾宾浩斯算法） |
+| [OpenBandPet](https://github.com/lladlam/OpenBandPet) | BandPet 早期版本（已废弃） |
+| [2026OpenVela](https://github.com/lladlam/2026OpenVela) | D13x 移植工作区索引 |
+
+---
+
+<div align="center">
+
+**感谢你花时间浏览我的主页！**
+
+![Profile Views](https://komarev.com/ghpvc/?username=lladlam&color=blueviolet&style=flat-square)
+
+</div>
