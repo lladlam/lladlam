@@ -1,7 +1,6 @@
 <div align="center">
 
 <h1>Hi, I'm lladlam 👋</h1>
-<sub>拉德拉姆</sub>
 
 <img src="Image_1787407762978_910.jpg" width="200" alt="avatar" />
 
