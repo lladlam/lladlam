@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm lladlam 👋
+# Hi, I'm lladlam <sup><sub>拉德拉姆</sub></sup> 👋
+
+<img src="Image_1787407762978_910.jpg" width="200" alt="avatar" />
 
 **全栈开发者 | 开源爱好者 | AI 硬件探索者**
 
