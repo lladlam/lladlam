@@ -53,30 +53,30 @@
 <tr>
 <td>
 
-### 💎 LlaShell
-> 开源 Windows Shell 替换
+### 💬 ClassIsland-MiMoTTS
+> ClassIsland 小米 MiMo TTS 语音插件
 
-`C++20` `Win32 SDK` `IPC`
+`C#` `ClassIsland` `TTS`
 
-- 多进程架构，无 COM/UWP
-- 文件管理器 + 任务栏 + 桌面
-- FFmpeg 缩略图生成
+- 支持 mimo-v2-tts / v2.5-tts / v2.5-tts-voiceclone
+- 音色克隆：本地音频样本克隆音色
+- 自然语言控制 + 唱歌模式
 
-[![](https://img.shields.io/github/stars/lladlam/LlaShell?style=social)](https://github.com/lladlam/LlaShell)
+[![](https://img.shields.io/github/stars/lladlam/ClassIsland-MiMoTTS?style=social)](https://github.com/lladlam/ClassIsland-MiMoTTS)
 
 </td>
 <td>
 
-### 🐾 BandPet
-> 小米手环宠物养成应用
+### 🪟 ClassIsland-Theme-LFG
+> 受 Apple Liquid Glass 启发的 ClassIsland 玻璃主题
 
-`Vela` `快应用` `AIoT`
+`XAML` `ClassIsland` `Design`
 
-- 500+ 活跃用户
-- 宠物养成 + 商城兑换 + 排行榜
-- 交换饰品等社交玩法
+- Apple Liquid Glass 设计语言
+- 玻璃质感半透明效果
+- 即装即用，复制到主题目录
 
-[![](https://img.shields.io/github/stars/lladlam/BandPet?style=social)](https://github.com/lladlam/BandPet)
+[![](https://img.shields.io/github/stars/lladlam/ClassIsland-Theme-LFG?style=social)](https://github.com/lladlam/ClassIsland-Theme-LFG)
 
 </td>
 </tr>
@@ -129,9 +129,9 @@
 
 | 项目 | 说明 |
 |:---|:---|
-| [ClassIsland-Theme-LFG](https://github.com/lladlam/ClassIsland-Theme-LFG) | 受 Apple Liquid Glass 启发的 ClassIsland 玻璃主题 |
-| [ClassIsland-MiMoTTS](https://github.com/lladlam/ClassIsland-MiMoTTS) | ClassIsland 小米 MiMo TTS 语音插件 |
 | [GetWebDeepseek](https://github.com/lladlam/GetWebDeepseek) | DeepSeek Web 端对话转 OpenAI 兼容 API |
+| [LlaShell](https://github.com/lladlam/LlaShell) | 开源 Windows Shell 替换（C++20 / 多进程架构） |
+| [BandPet](https://github.com/lladlam/BandPet) | 小米手环宠物养成应用（500+ 用户） |
 | [BandEnglish](https://github.com/lladlam/BandEnglish) | 小米手环英语学习应用（艾宾浩斯算法） |
 | [OpenBandPet](https://github.com/lladlam/OpenBandPet) | BandPet 早期版本（已废弃） |
 | [2026OpenVela](https://github.com/lladlam/2026OpenVela) | D13x 移植工作区索引 |
