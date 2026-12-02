@@ -35,7 +35,7 @@
 - 逐字歌词、AutoMix、均衡器
 - 小米 HyperOS 焦点通知适配
 
-[![](https://img.shields.io/github/stars/lladlam/MeloX-Android?style=social)](https://github.com/lladlam/MeloX-Android)
+[![](https://img.shields.io/github/stars/MeloX-Third/MeloX-Android?style=social)](https://github.com/MeloX-Third/MeloX-Android)
 
 </td>
 <td width="50%">
